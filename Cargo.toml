@@ -1,0 +1,66 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/blenlib",
+    "crates/makesdna",
+    "crates/blenloader",
+    "crates/blenkernel",
+]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+license = "GPL-3.0-or-later"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+# Never crash on input: no unwrap/expect/panics/indexing outside tests (see clippy.toml).
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "deny"
+todo = "deny"
+unimplemented = "deny"
+unreachable = "deny"
+dbg_macro = "warn"
+too_many_arguments = "allow"
+
+[workspace.dependencies]
+# Our crates are named after the module of the original they port.
+blenlib = { package = "blendercraft-blenlib", path = "crates/blenlib" }
+makesdna = { package = "blendercraft-makesdna", path = "crates/makesdna" }
+blenloader = { package = "blendercraft-blenloader", path = "crates/blenloader" }
+blenkernel = { package = "blendercraft-blenkernel", path = "crates/blenkernel" }
+draw = { package = "blendercraft-draw", path = "crates/draw" }
+wgpu = { version = "30", default-features = false, features = ["std", "parking_lot", "vulkan", "dx12", "metal", "wgsl"] }
+winit = "0.30"
+pollster = "0.4"
+bytemuck = { version = "1", features = ["derive"] }
+rayon = "1.12"
+rustc-hash = "2"
+flate2 = "1"
+zstd = { version = "0.13", default-features = false }
+png = "0.18"
+log = "0.4"
+env_logger = { version = "0.11", default-features = false }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+codegen-units = 16
+debug = false
+
+# Benchmarks and timing against the original use this.
+[profile.bench-release]
+inherits = "release"
+lto = "fat"
+codegen-units = 1

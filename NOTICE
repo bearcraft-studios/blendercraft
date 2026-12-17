@@ -1,0 +1,20 @@
+BlenderCraft (working name)
+Copyright (C) 2026 BlenderCraft authors
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU General Public License as published by the Free Software Foundation, either version 3 of the
+License, or (at your option) any later version. See LICENSE.
+
+Much of this program is ported from the source code of Blender (https://www.blender.org),
+Copyright (C) Blender Authors and NaN Holding BV, licensed GPL-2.0-or-later. Each ported file
+keeps the original copyright lines and licence identifier and names the file it was ported from.
+"Blender" is a trademark of the Blender Foundation; this program is not made or endorsed by it.
+
+Licences in this repository (texts in LICENSES/):
+- GPL-3.0-or-later: the program as a whole and our own files.
+- GPL-2.0-or-later: files ported from Blender's source.
+- Apache-2.0, MIT: kept for parts that come under them later (e.g. code ported from Cycles,
+  Apache-2.0) and for Rust crates the program links (their own licence files ship with them).
+
+No Blender assets (icons, fonts, splash screens, studio lights, matcaps, HDRIs, brushes)
+are included yet. When one is added, its licence is recorded here and in LICENSES/.
