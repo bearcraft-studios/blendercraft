@@ -6,6 +6,8 @@ BlenderCraft
 BlenderCraft is Blender rewritten in Rust: the free and open source 3D creation suite, with the same
 behaviour, the same .blend files and the same Python API for add-ons.
 
+Based on Blender 5.3.1.
+
 Status
 ------
 
