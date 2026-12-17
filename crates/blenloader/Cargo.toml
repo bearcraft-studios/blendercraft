@@ -1,0 +1,23 @@
+[package]
+name = "blendercraft-blenloader"
+description = "Reading .blend files: header, compression, block headers, pointers between blocks (port of source/blender/blenloader)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+name = "blenloader"
+
+[dependencies]
+makesdna.workspace = true
+rustc-hash.workspace = true
+rayon.workspace = true
+flate2.workspace = true
+zstd.workspace = true
+bytemuck.workspace = true
+memmap2 = "0.9"
+
+[lints]
+workspace = true

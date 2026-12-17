@@ -1,0 +1,23 @@
+[package]
+name = "blendercraft-blenkernel"
+description = "The data kernel: meshes, objects, scenes and views read from .blend files (port of source/blender/blenkernel)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+name = "blenkernel"
+
+[dependencies]
+blenlib.workspace = true
+blenloader.workspace = true
+rayon.workspace = true
+rustc-hash.workspace = true
+
+[dev-dependencies]
+serde_json = "1"
+
+[lints]
+workspace = true
