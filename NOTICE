@@ -16,5 +16,13 @@ Licences in this repository (texts in LICENSES/):
 - Apache-2.0, MIT: kept for parts that come under them later (e.g. code ported from Cycles,
   Apache-2.0) and for Rust crates the program links (their own licence files ship with them).
 
-No Blender assets (icons, fonts, splash screens, studio lights, matcaps, HDRIs, brushes)
+The app icon (assets/app-icon/) is made from:
+- the Blender logo's shape, from Blender's sources (release/freedesktop/icons/scalable/apps/
+  blender.svg), recoloured; the Blender logo is a trademark of the Blender Foundation;
+- the "R" of the Rust logo (rust-lang/rust-artwork, logo/rust-logo.svg), by the Rust project,
+  under the Creative Commons Attribution licence (CC-BY); Rust and the Rust logo are trademarks
+  of the Rust Foundation.
+Both foundations' trademark policies apply to the icon; check them before it ships in a release.
+
+No other Blender assets (icons, fonts, splash screens, studio lights, matcaps, HDRIs, brushes)
 are included yet. When one is added, its licence is recorded here and in LICENSES/.
