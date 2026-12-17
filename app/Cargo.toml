@@ -1,0 +1,27 @@
+[package]
+name = "blendercraft"
+description = "The BlenderCraft application: open .blend files, view them, compare timings with the original."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "blendercraft"
+path = "src/main.rs"
+
+[dependencies]
+blenlib.workspace = true
+blenloader.workspace = true
+blenkernel.workspace = true
+draw.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+pollster.workspace = true
+png.workspace = true
+log.workspace = true
+env_logger.workspace = true
+
+[lints]
+workspace = true

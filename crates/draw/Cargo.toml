@@ -1,0 +1,27 @@
+[package]
+name = "blendercraft-draw"
+description = "Drawing the viewport on the GPU with wgpu: the solid (workbench) engine and overlays (port of source/blender/draw)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+name = "draw"
+
+[dependencies]
+blenlib.workspace = true
+blenloader.workspace = true
+blenkernel.workspace = true
+wgpu.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+rayon.workspace = true
+log.workspace = true
+
+[dev-dependencies]
+naga = { version = "30", features = ["wgsl-in"] }
+
+[lints]
+workspace = true

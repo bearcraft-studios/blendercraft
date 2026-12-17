@@ -5,6 +5,8 @@ members = [
     "crates/makesdna",
     "crates/blenloader",
     "crates/blenkernel",
+    "crates/draw",
+    "app",
 ]
 
 [workspace.package]
